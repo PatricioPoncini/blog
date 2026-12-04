@@ -28,6 +28,8 @@ Before anyone panics, Laravel PHP is not going away. The announcement makes it c
 
 What did make noise was the number that came with the announcement: **1,774 requests per second versus 97 for Laravel PHP**, with the same app on the same instance size. 18 times more.
 
+This topic is close to home. In a previous role I built a rankings and rewards system for an online gaming platform from scratch in Rust, so I know firsthand what Rust offers and also what it costs.
+
 Laravel is not the first. It is the latest in a list that already includes Discord, Cloudflare, Microsoft, Google, the Linux kernel, OpenAI and GitHub. This post is an attempt to separate the hype from the data: What each of them migrated, with what results according to their own sources, and what they paid for it.
 
 Sources: [Introducing Laravel for Rust](https://laravel.com/blog/introducing-laravel-for-rust) · [Laravel Rust and Laravel Cloud for every framework](https://laravel.com/blog/laravel-rust-and-laravel-cloud-for-every-framework)
