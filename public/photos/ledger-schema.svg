@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 480" width="900" height="480">
+<rect x="0.5" y="0.5" width="899" height="479" rx="14" fill="#111113" stroke="#27272a"/>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#a1a1aa"/></marker><marker id="arrA" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#fbbf24"/></marker></defs>
+<rect x="30" y="40" width="250" height="210" rx="10" fill="#18181b" stroke="#27272a" />
+<text x="46" y="68" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" fill="#e4e4e7" font-weight="700" text-anchor="start" >transactions</text>
+<line x1="30" y1="82" x2="280" y2="82" stroke="#27272a" stroke-width="1" />
+<text x="46" y="106" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#a1a1aa" font-weight="400" text-anchor="start" >id</text>
+<text x="46" y="132" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#a1a1aa" font-weight="400" text-anchor="start" >idempotency_key</text>
+<text x="46" y="158" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#a1a1aa" font-weight="400" text-anchor="start" >reference</text>
+<text x="46" y="184" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#a1a1aa" font-weight="400" text-anchor="start" >description</text>
+<text x="46" y="210" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#fbbf24" font-weight="400" text-anchor="start" >reverses_id</text>
+<text x="46" y="236" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#a1a1aa" font-weight="400" text-anchor="start" >created_at</text>
+<rect x="325" y="40" width="250" height="184" rx="10" fill="#18181b" stroke="#38bdf8" />
+<text x="341" y="68" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" fill="#e4e4e7" font-weight="700" text-anchor="start" >entries</text>
+<line x1="325" y1="82" x2="575" y2="82" stroke="#27272a" stroke-width="1" />
+<text x="341" y="106" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#a1a1aa" font-weight="400" text-anchor="start" >id</text>
+<text x="341" y="132" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#a1a1aa" font-weight="400" text-anchor="start" >transaction_id</text>
+<text x="341" y="158" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#a1a1aa" font-weight="400" text-anchor="start" >account_id</text>
+<text x="341" y="184" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#38bdf8" font-weight="400" text-anchor="start" >amount BIGINT</text>
+<text x="341" y="210" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#a1a1aa" font-weight="400" text-anchor="start" >created_at</text>
+<rect x="620" y="40" width="250" height="184" rx="10" fill="#18181b" stroke="#27272a" />
+<text x="636" y="68" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" fill="#e4e4e7" font-weight="700" text-anchor="start" >accounts</text>
+<line x1="620" y1="82" x2="870" y2="82" stroke="#27272a" stroke-width="1" />
+<text x="636" y="106" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#a1a1aa" font-weight="400" text-anchor="start" >id</text>
+<text x="636" y="132" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#a1a1aa" font-weight="400" text-anchor="start" >code</text>
+<text x="636" y="158" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#a1a1aa" font-weight="400" text-anchor="start" >currency</text>
+<text x="636" y="184" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#a1a1aa" font-weight="400" text-anchor="start" >normal_side</text>
+<text x="636" y="210" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#a1a1aa" font-weight="400" text-anchor="start" >allow_negative</text>
+<rect x="620" y="290" width="250" height="132" rx="10" fill="#18181b" stroke="#27272a" stroke-dasharray="6 5"/>
+<text x="636" y="318" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" fill="#e4e4e7" font-weight="700" text-anchor="start" >account_balances</text>
+<line x1="620" y1="332" x2="870" y2="332" stroke="#27272a" stroke-width="1" />
+<text x="636" y="356" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#a1a1aa" font-weight="400" text-anchor="start" >account_id</text>
+<text x="636" y="382" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#a1a1aa" font-weight="400" text-anchor="start" >balance</text>
+<text x="636" y="408" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#a1a1aa" font-weight="400" text-anchor="start" >version</text>
+<path d="M280,120 L325,120" stroke="#a1a1aa" stroke-width="1.5" fill="none" marker-end="url(#arr)"/>
+<text x="286" y="112" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#a1a1aa" font-weight="400" text-anchor="start" >1 → N</text>
+<path d="M620,120 L575,120" stroke="#a1a1aa" stroke-width="1.5" fill="none" marker-end="url(#arr)"/>
+<text x="582" y="112" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#a1a1aa" font-weight="400" text-anchor="start" >1 → N</text>
+<path d="M745,234 L745,290" stroke="#a1a1aa" stroke-width="1.5" fill="none" stroke-dasharray="4 4" marker-end="url(#arr)"/>
+<text x="755" y="268" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#a1a1aa" font-weight="400" text-anchor="start" >1 → 1</text>
+<text x="745" y="455" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#a1a1aa" font-weight="400" text-anchor="middle" >caché, se puede reconstruir</text>
+<path d="M30,196 C5,196 5,72 30,72" stroke="#fbbf24" stroke-width="1.5" fill="none" marker-end="url(#arrA)"/>
+<rect x="325" y="254" width="250" height="40" rx="8" fill="#052e1f" stroke="#34d399" />
+<text x="450" y="279" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" fill="#34d399" font-weight="600" text-anchor="middle" >Σ amount por transacción = 0</text>
+<rect x="325" y="306" width="250" height="40" rx="8" fill="#2a0d14" stroke="#fb7185" />
+<text x="450" y="331" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" fill="#fb7185" font-weight="600" text-anchor="middle" >solo INSERT</text>
+<text x="450" y="374" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#a1a1aa" font-weight="400" text-anchor="middle" >centavos · + débito / − crédito</text>
+</svg>
