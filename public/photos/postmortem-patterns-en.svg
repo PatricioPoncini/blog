@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 426" width="980" height="426">
+<rect x="0.5" y="0.5" width="979" height="425" rx="14" fill="#111113" stroke="#27272a"/>
+<text x="40" y="44" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="17" fill="#e4e4e7" font-weight="700" text-anchor="start">Six patterns, four outages</text>
+<text x="560" y="80" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" fill="#e4e4e7" font-weight="700" text-anchor="middle">AWS</text>
+<text x="560" y="98" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#a1a1aa" font-weight="400" text-anchor="middle">Oct 2025</text>
+<text x="660" y="80" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" fill="#e4e4e7" font-weight="700" text-anchor="middle">Cloudflare</text>
+<text x="660" y="98" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#a1a1aa" font-weight="400" text-anchor="middle">Nov 2025</text>
+<text x="770" y="80" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" fill="#e4e4e7" font-weight="700" text-anchor="middle">Google Cloud</text>
+<text x="770" y="98" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#a1a1aa" font-weight="400" text-anchor="middle">Jun 2025</text>
+<text x="880" y="80" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" fill="#e4e4e7" font-weight="700" text-anchor="middle">CrowdStrike</text>
+<text x="880" y="98" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#a1a1aa" font-weight="400" text-anchor="middle">Jul 2024</text>
+<rect x="30" y="112" width="920" height="44" rx="6" fill="#0b0b0d" stroke="#0b0b0d" />
+<text x="46" y="139" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13.5" fill="#e4e4e7" font-weight="500" text-anchor="start">Triggered by a data or config change, not a deploy</text>
+<text x="560" y="140" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="17" fill="#34d399" font-weight="700" text-anchor="middle">✓</text>
+<text x="660" y="140" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="17" fill="#34d399" font-weight="700" text-anchor="middle">✓</text>
+<text x="770" y="140" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="17" fill="#34d399" font-weight="700" text-anchor="middle">✓</text>
+<text x="880" y="140" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="17" fill="#34d399" font-weight="700" text-anchor="middle">✓</text>
+<text x="46" y="183" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13.5" fill="#e4e4e7" font-weight="500" text-anchor="start">The bug had been latent for a while</text>
+<text x="560" y="184" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="17" fill="#34d399" font-weight="700" text-anchor="middle">✓</text>
+<text x="660" y="184" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="17" fill="#34d399" font-weight="700" text-anchor="middle">✓</text>
+<text x="770" y="184" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="17" fill="#34d399" font-weight="700" text-anchor="middle">✓</text>
+<text x="880" y="184" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="17" fill="#34d399" font-weight="700" text-anchor="middle">✓</text>
+<rect x="30" y="200" width="920" height="44" rx="6" fill="#0b0b0d" stroke="#0b0b0d" />
+<text x="46" y="227" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13.5" fill="#e4e4e7" font-weight="500" text-anchor="start">The change reached everyone at once</text>
+<text x="560" y="228" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="17" fill="#fbbf24" font-weight="700" text-anchor="middle">~</text>
+<text x="660" y="228" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="17" fill="#34d399" font-weight="700" text-anchor="middle">✓</text>
+<text x="770" y="228" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="17" fill="#34d399" font-weight="700" text-anchor="middle">✓</text>
+<text x="880" y="228" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="17" fill="#34d399" font-weight="700" text-anchor="middle">✓</text>
+<text x="46" y="271" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13.5" fill="#e4e4e7" font-weight="500" text-anchor="start">An assumption about the input was never checked</text>
+<text x="560" y="272" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="17" fill="#fbbf24" font-weight="700" text-anchor="middle">~</text>
+<text x="660" y="272" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="17" fill="#34d399" font-weight="700" text-anchor="middle">✓</text>
+<text x="770" y="272" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="17" fill="#34d399" font-weight="700" text-anchor="middle">✓</text>
+<text x="880" y="272" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="17" fill="#34d399" font-weight="700" text-anchor="middle">✓</text>
+<rect x="30" y="288" width="920" height="44" rx="6" fill="#0b0b0d" stroke="#0b0b0d" />
+<text x="46" y="315" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13.5" fill="#e4e4e7" font-weight="500" text-anchor="start">Recovering cost more than breaking</text>
+<text x="560" y="316" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="17" fill="#34d399" font-weight="700" text-anchor="middle">✓</text>
+<text x="660" y="316" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="17" fill="#fbbf24" font-weight="700" text-anchor="middle">~</text>
+<text x="770" y="316" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="17" fill="#34d399" font-weight="700" text-anchor="middle">✓</text>
+<text x="880" y="316" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="17" fill="#34d399" font-weight="700" text-anchor="middle">✓</text>
+<text x="46" y="359" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13.5" fill="#e4e4e7" font-weight="500" text-anchor="start">The diagnosis tools failed too</text>
+<text x="560" y="360" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="17" fill="#a1a1aa" font-weight="700" text-anchor="middle">—</text>
+<text x="660" y="360" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="17" fill="#34d399" font-weight="700" text-anchor="middle">✓</text>
+<text x="770" y="360" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="17" fill="#34d399" font-weight="700" text-anchor="middle">✓</text>
+<text x="880" y="360" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="17" fill="#a1a1aa" font-weight="700" text-anchor="middle">—</text>
+<text x="46" y="406" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#34d399" font-weight="600" text-anchor="start">✓ clear</text>
+<text x="196" y="406" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#fbbf24" font-weight="600" text-anchor="start">~ partial</text>
+<text x="346" y="406" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#a1a1aa" font-weight="600" text-anchor="start">— n/a / not reported</text>
+</svg>

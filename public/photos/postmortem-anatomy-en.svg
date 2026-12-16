@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 510" width="980" height="510">
+<rect x="0.5" y="0.5" width="979" height="509" rx="14" fill="#111113" stroke="#27272a"/>
+<text x="40" y="50" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="18" fill="#e4e4e7" font-weight="700" text-anchor="start">Anatomy of a postmortem</text>
+<text x="40" y="74" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" fill="#a1a1aa" font-weight="400" text-anchor="start">Each section answers one question. Read them in this order.</text>
+<rect x="40" y="100" width="900" height="50" rx="8" fill="#0b0b0d" stroke="#27272a" />
+<rect x="40" y="100" width="6" height="50" rx="3" fill="#38bdf8"/>
+<text x="64" y="131" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#a1a1aa" font-weight="600" text-anchor="start">1</text>
+<text x="90" y="131" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="15" fill="#e4e4e7" font-weight="600" text-anchor="start">Summary and impact</text>
+<text x="380" y="131" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14" fill="#a1a1aa" font-weight="400" text-anchor="start">Who was affected, how much, and for how long?</text>
+<rect x="40" y="160" width="900" height="50" rx="8" fill="#0b0b0d" stroke="#27272a" />
+<rect x="40" y="160" width="6" height="50" rx="3" fill="#38bdf8"/>
+<text x="64" y="191" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#a1a1aa" font-weight="600" text-anchor="start">2</text>
+<text x="90" y="191" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="15" fill="#e4e4e7" font-weight="600" text-anchor="start">Timeline</text>
+<text x="380" y="191" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14" fill="#a1a1aa" font-weight="400" text-anchor="start">How long until they noticed? And until it was fixed?</text>
+<rect x="40" y="220" width="900" height="50" rx="8" fill="#0b0b0d" stroke="#27272a" />
+<rect x="40" y="220" width="6" height="50" rx="3" fill="#fbbf24"/>
+<text x="64" y="251" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#a1a1aa" font-weight="600" text-anchor="start">3</text>
+<text x="90" y="251" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="15" fill="#e4e4e7" font-weight="600" text-anchor="start">Trigger</text>
+<text x="380" y="251" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14" fill="#a1a1aa" font-weight="400" text-anchor="start">What changed right before everything broke?</text>
+<rect x="40" y="280" width="900" height="50" rx="8" fill="#0b0b0d" stroke="#27272a" />
+<rect x="40" y="280" width="6" height="50" rx="3" fill="#fbbf24"/>
+<text x="64" y="311" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#a1a1aa" font-weight="600" text-anchor="start">4</text>
+<text x="90" y="311" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="15" fill="#e4e4e7" font-weight="600" text-anchor="start">Latent conditions</text>
+<text x="380" y="311" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14" fill="#a1a1aa" font-weight="400" text-anchor="start">What was already broken, waiting for that change?</text>
+<rect x="40" y="340" width="900" height="50" rx="8" fill="#0b0b0d" stroke="#27272a" />
+<rect x="40" y="340" width="6" height="50" rx="3" fill="#34d399"/>
+<text x="64" y="371" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#a1a1aa" font-weight="600" text-anchor="start">5</text>
+<text x="90" y="371" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="15" fill="#e4e4e7" font-weight="600" text-anchor="start">Detection and response</text>
+<text x="380" y="371" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14" fill="#a1a1aa" font-weight="400" text-anchor="start">What helped and what got in the way of recovery?</text>
+<rect x="40" y="400" width="900" height="50" rx="8" fill="#0b0b0d" stroke="#27272a" />
+<rect x="40" y="400" width="6" height="50" rx="3" fill="#34d399"/>
+<text x="64" y="431" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#a1a1aa" font-weight="600" text-anchor="start">6</text>
+<text x="90" y="431" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="15" fill="#e4e4e7" font-weight="600" text-anchor="start">Action items</text>
+<text x="380" y="431" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14" fill="#a1a1aa" font-weight="400" text-anchor="start">Do they fix the cause or only the symptom?</text>
+<rect x="40" y="472" width="12" height="12" rx="3" fill="#38bdf8"/>
+<text x="60" y="483" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#a1a1aa" font-weight="400" text-anchor="start">what happened</text>
+<rect x="190" y="472" width="12" height="12" rx="3" fill="#fbbf24"/>
+<text x="210" y="483" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#a1a1aa" font-weight="400" text-anchor="start">why it happened</text>
+<rect x="340" y="472" width="12" height="12" rx="3" fill="#34d399"/>
+<text x="360" y="483" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#a1a1aa" font-weight="400" text-anchor="start">what changes</text>
+</svg>
