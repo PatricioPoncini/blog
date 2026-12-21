@@ -1,7 +1,7 @@
 ---
 title: 'Cómo leer un postmortem: lo que tienen en común las grandes caídas de internet'
 summary: 'AWS, Cloudflare, Google Cloud y CrowdStrike tiraron media internet en el último año y medio, y los cuatro publicaron qué pasó. Leídos juntos, cuentan la misma historia: un cambio chico, un bug que esperaba hace meses y una recuperación más difícil que la caída. Cómo leer un postmortem, y seis patrones para buscar en tu propio sistema.'
-date: '2027-01-11'
+date: '2026-12-16'
 draft: false
 tags:
   - SRE

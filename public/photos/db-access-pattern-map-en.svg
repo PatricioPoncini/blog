@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 544" width="980" height="544">
+<defs><marker id="ma1a1aa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#a1a1aa"/></marker></defs>
+<rect x="0.5" y="0.5" width="979" height="543" rx="14" fill="#111113" stroke="#27272a"/>
+<text x="40" y="40" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="16" fill="#e4e4e7" font-weight="700" text-anchor="start">From access pattern to database family</text>
+<text x="40" y="82" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#a1a1aa" font-weight="700" text-anchor="start">HOW YOU READ AND WRITE</text>
+<text x="440" y="82" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#a1a1aa" font-weight="700" text-anchor="start">FAMILY</text>
+<text x="690" y="82" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#a1a1aa" font-weight="700" text-anchor="start">EXAMPLES</text>
+<rect x="40" y="98" width="360" height="36" rx="8" fill="#18181b" stroke="#27272a"/>
+<text x="56" y="121" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" fill="#e4e4e7" font-weight="400" text-anchor="start">Varied queries, joins, transactions</text>
+<path d="M400,116 L436,116" stroke="#a1a1aa" stroke-width="1.3" fill="none" marker-end="url(#ma1a1aa)"/>
+<rect x="440" y="98" width="220" height="36" rx="8" fill="#111113" stroke="#111113"/>
+<rect x="440" y="98" width="220" height="36" rx="8" fill="#38bdf8" fill-opacity="0.12" stroke="#38bdf8"/>
+<text x="550" y="121" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" fill="#38bdf8" font-weight="700" text-anchor="middle">Relational</text>
+<text x="690" y="121" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#a1a1aa" font-weight="400" text-anchor="start">Postgres, MySQL</text>
+<rect x="40" y="144" width="360" height="36" rx="8" fill="#18181b" stroke="#27272a"/>
+<text x="56" y="167" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" fill="#e4e4e7" font-weight="400" text-anchor="start">Always by a known key</text>
+<path d="M400,162 L436,162" stroke="#a1a1aa" stroke-width="1.3" fill="none" marker-end="url(#ma1a1aa)"/>
+<rect x="440" y="144" width="220" height="36" rx="8" fill="#111113" stroke="#111113"/>
+<rect x="440" y="144" width="220" height="36" rx="8" fill="#fbbf24" fill-opacity="0.12" stroke="#fbbf24"/>
+<text x="550" y="167" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" fill="#fbbf24" font-weight="700" text-anchor="middle">Key-value</text>
+<text x="690" y="167" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#a1a1aa" font-weight="400" text-anchor="start">Redis, DynamoDB</text>
+<rect x="40" y="190" width="360" height="36" rx="8" fill="#18181b" stroke="#27272a"/>
+<text x="56" y="213" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" fill="#e4e4e7" font-weight="400" text-anchor="start">An aggregate read as a whole</text>
+<path d="M400,208 L436,208" stroke="#a1a1aa" stroke-width="1.3" fill="none" marker-end="url(#ma1a1aa)"/>
+<rect x="440" y="190" width="220" height="36" rx="8" fill="#111113" stroke="#111113"/>
+<rect x="440" y="190" width="220" height="36" rx="8" fill="#a78bfa" fill-opacity="0.12" stroke="#a78bfa"/>
+<text x="550" y="213" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" fill="#a78bfa" font-weight="700" text-anchor="middle">Document</text>
+<text x="690" y="213" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#a1a1aa" font-weight="400" text-anchor="start">MongoDB, Firestore</text>
+<rect x="40" y="236" width="360" height="36" rx="8" fill="#18181b" stroke="#27272a"/>
+<text x="56" y="259" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" fill="#e4e4e7" font-weight="400" text-anchor="start">Massive writes, reads by partition</text>
+<path d="M400,254 L436,254" stroke="#a1a1aa" stroke-width="1.3" fill="none" marker-end="url(#ma1a1aa)"/>
+<rect x="440" y="236" width="220" height="36" rx="8" fill="#111113" stroke="#111113"/>
+<rect x="440" y="236" width="220" height="36" rx="8" fill="#34d399" fill-opacity="0.12" stroke="#34d399"/>
+<text x="550" y="259" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" fill="#34d399" font-weight="700" text-anchor="middle">Wide-column (LSM)</text>
+<text x="690" y="259" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#a1a1aa" font-weight="400" text-anchor="start">Cassandra, ScyllaDB</text>
+<rect x="40" y="282" width="360" height="36" rx="8" fill="#18181b" stroke="#27272a"/>
+<text x="56" y="305" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" fill="#e4e4e7" font-weight="400" text-anchor="start">Aggregations over billions of rows</text>
+<path d="M400,300 L436,300" stroke="#a1a1aa" stroke-width="1.3" fill="none" marker-end="url(#ma1a1aa)"/>
+<rect x="440" y="282" width="220" height="36" rx="8" fill="#111113" stroke="#111113"/>
+<rect x="440" y="282" width="220" height="36" rx="8" fill="#34d399" fill-opacity="0.12" stroke="#34d399"/>
+<text x="550" y="305" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" fill="#34d399" font-weight="700" text-anchor="middle">Columnar (OLAP)</text>
+<text x="690" y="305" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#a1a1aa" font-weight="400" text-anchor="start">ClickHouse, BigQuery</text>
+<rect x="40" y="328" width="360" height="36" rx="8" fill="#18181b" stroke="#27272a"/>
+<text x="56" y="351" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" fill="#e4e4e7" font-weight="400" text-anchor="start">Time-ordered data with retention</text>
+<path d="M400,346 L436,346" stroke="#a1a1aa" stroke-width="1.3" fill="none" marker-end="url(#ma1a1aa)"/>
+<rect x="440" y="328" width="220" height="36" rx="8" fill="#111113" stroke="#111113"/>
+<rect x="440" y="328" width="220" height="36" rx="8" fill="#fbbf24" fill-opacity="0.12" stroke="#fbbf24"/>
+<text x="550" y="351" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" fill="#fbbf24" font-weight="700" text-anchor="middle">Time series</text>
+<text x="690" y="351" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#a1a1aa" font-weight="400" text-anchor="start">TimescaleDB, Prometheus</text>
+<rect x="40" y="374" width="360" height="36" rx="8" fill="#18181b" stroke="#27272a"/>
+<text x="56" y="397" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" fill="#e4e4e7" font-weight="400" text-anchor="start">Free text and relevance</text>
+<path d="M400,392 L436,392" stroke="#a1a1aa" stroke-width="1.3" fill="none" marker-end="url(#ma1a1aa)"/>
+<rect x="440" y="374" width="220" height="36" rx="8" fill="#111113" stroke="#111113"/>
+<rect x="440" y="374" width="220" height="36" rx="8" fill="#38bdf8" fill-opacity="0.12" stroke="#38bdf8"/>
+<text x="550" y="397" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" fill="#38bdf8" font-weight="700" text-anchor="middle">Search</text>
+<text x="690" y="397" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#a1a1aa" font-weight="400" text-anchor="start">Elasticsearch, OpenSearch</text>
+<rect x="40" y="420" width="360" height="36" rx="8" fill="#18181b" stroke="#27272a"/>
+<text x="56" y="443" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" fill="#e4e4e7" font-weight="400" text-anchor="start">Many-hop traversals</text>
+<path d="M400,438 L436,438" stroke="#a1a1aa" stroke-width="1.3" fill="none" marker-end="url(#ma1a1aa)"/>
+<rect x="440" y="420" width="220" height="36" rx="8" fill="#111113" stroke="#111113"/>
+<rect x="440" y="420" width="220" height="36" rx="8" fill="#a78bfa" fill-opacity="0.12" stroke="#a78bfa"/>
+<text x="550" y="443" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" fill="#a78bfa" font-weight="700" text-anchor="middle">Graph</text>
+<text x="690" y="443" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#a1a1aa" font-weight="400" text-anchor="start">Neo4j</text>
+<rect x="40" y="466" width="360" height="36" rx="8" fill="#18181b" stroke="#27272a"/>
+<text x="56" y="489" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" fill="#e4e4e7" font-weight="400" text-anchor="start">Whatever is most similar to this</text>
+<path d="M400,484 L436,484" stroke="#a1a1aa" stroke-width="1.3" fill="none" marker-end="url(#ma1a1aa)"/>
+<rect x="440" y="466" width="220" height="36" rx="8" fill="#111113" stroke="#111113"/>
+<rect x="440" y="466" width="220" height="36" rx="8" fill="#fb7185" fill-opacity="0.12" stroke="#fb7185"/>
+<text x="550" y="489" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" fill="#fb7185" font-weight="700" text-anchor="middle">Vector</text>
+<text x="690" y="489" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#a1a1aa" font-weight="400" text-anchor="start">pgvector, Qdrant</text>
+</svg>

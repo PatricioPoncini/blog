@@ -1,7 +1,7 @@
 ---
 title: 'How to read a postmortem: what the internet''s biggest outages have in common'
 summary: 'AWS, Cloudflare, Google Cloud and CrowdStrike each took down a big chunk of the internet in the last year and a half, and all four published what happened. Read together, they tell the same story: a small change, a bug that had been waiting for months, and a recovery harder than the outage itself. How to read a postmortem, and six patterns to look for in your own system.'
-date: '2027-01-11'
+date: '2026-12-16'
 draft: false
 tags:
   - SRE

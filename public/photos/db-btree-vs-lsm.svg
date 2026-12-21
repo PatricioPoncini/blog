@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 520" width="980" height="520">
+<defs><marker id="m34d399" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#34d399"/></marker><marker id="ma1a1aa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#a1a1aa"/></marker><marker id="mfbbf24" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#fbbf24"/></marker></defs>
+<rect x="0.5" y="0.5" width="979" height="519" rx="14" fill="#111113" stroke="#27272a"/>
+<text x="40" y="40" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="16" fill="#e4e4e7" font-weight="700" text-anchor="start">Las dos estructuras debajo de casi todas las bases</text>
+<rect x="30" y="64" width="450" height="430" rx="12" fill="#0b0b0d" stroke="#27272a"/>
+<text x="50" y="94" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="15" fill="#38bdf8" font-weight="700" text-anchor="start">B-tree</text>
+<text x="50" y="114" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#a1a1aa" font-weight="400" text-anchor="start">páginas ordenadas que se modifican en el lugar</text>
+<rect x="200" y="134" width="110" height="32" rx="7" fill="#18181b" stroke="#38bdf8"/>
+<text x="255" y="155" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#e4e4e7" font-weight="400" text-anchor="middle">10 | 50</text>
+<path d="M255,166 L115,210" stroke="#a1a1aa" stroke-width="1.2" fill="none" marker-end="url(#ma1a1aa)"/>
+<rect x="60" y="212" width="110" height="32" rx="7" fill="#18181b" stroke="#27272a"/>
+<text x="115" y="233" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#e4e4e7" font-weight="400" text-anchor="middle">1 3 7</text>
+<path d="M255,166 L255,210" stroke="#a1a1aa" stroke-width="1.2" fill="none" marker-end="url(#ma1a1aa)"/>
+<rect x="200" y="212" width="110" height="32" rx="7" fill="#18181b" stroke="#27272a"/>
+<text x="255" y="233" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#e4e4e7" font-weight="400" text-anchor="middle">12 30 41</text>
+<path d="M255,166 L395,210" stroke="#a1a1aa" stroke-width="1.2" fill="none" marker-end="url(#ma1a1aa)"/>
+<rect x="340" y="212" width="110" height="32" rx="7" fill="#18181b" stroke="#27272a"/>
+<text x="395" y="233" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#e4e4e7" font-weight="400" text-anchor="middle">55 80 93</text>
+<rect x="200" y="212" width="110" height="32" rx="7" fill="#111113" stroke="#111113"/>
+<rect x="200" y="212" width="110" height="32" rx="7" fill="#fbbf24" fill-opacity="0.12" stroke="#fbbf24"/>
+<text x="255" y="233" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#fbbf24" font-weight="700" text-anchor="middle">12 30 41</text>
+<text x="255" y="268" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#fbbf24" font-weight="400" text-anchor="middle">UPDATE: busca la hoja y la reescribe</text>
+<text x="56" y="312" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="15" fill="#34d399" font-weight="700" text-anchor="middle">+</text>
+<text x="72" y="312" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" fill="#e4e4e7" font-weight="400" text-anchor="start">Lecturas puntuales y por rango rápidas</text>
+<text x="56" y="338" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="15" fill="#34d399" font-weight="700" text-anchor="middle">+</text>
+<text x="72" y="338" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" fill="#e4e4e7" font-weight="400" text-anchor="start">Un solo lugar donde está cada clave</text>
+<text x="56" y="364" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="15" fill="#fb7185" font-weight="700" text-anchor="middle">−</text>
+<text x="72" y="364" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" fill="#e4e4e7" font-weight="400" text-anchor="start">Cada escritura es I/O aleatorio</text>
+<text x="56" y="390" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="15" fill="#fb7185" font-weight="700" text-anchor="middle">−</text>
+<text x="72" y="390" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" fill="#e4e4e7" font-weight="400" text-anchor="start">Páginas a medio llenar, fragmentación</text>
+<text x="50" y="470" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#a1a1aa" font-weight="400" text-anchor="start">Postgres, MySQL (InnoDB), SQL Server</text>
+<rect x="500" y="64" width="450" height="430" rx="12" fill="#0b0b0d" stroke="#27272a"/>
+<text x="520" y="94" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="15" fill="#34d399" font-weight="700" text-anchor="start">LSM-tree</text>
+<text x="520" y="114" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#a1a1aa" font-weight="400" text-anchor="start">se escribe en memoria y se vuelca ordenado a disco</text>
+<rect x="520" y="134" width="170" height="34" rx="7" fill="#111113" stroke="#111113"/>
+<rect x="520" y="134" width="170" height="34" rx="7" fill="#34d399" fill-opacity="0.12" stroke="#34d399"/>
+<text x="605" y="156" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#34d399" font-weight="700" text-anchor="middle">memtable</text>
+<text x="700" y="156" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#a1a1aa" font-weight="400" text-anchor="start">RAM + log</text>
+<path d="M605,168 L605,186" stroke="#34d399" stroke-width="1.4" fill="none" marker-end="url(#m34d399)"/>
+<text x="615" y="182" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#a1a1aa" font-weight="400" text-anchor="start">flush</text>
+<text x="520" y="209" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#a1a1aa" font-weight="700" text-anchor="start">L0</text>
+<rect x="550" y="190" width="52" height="28" rx="6" fill="#18181b" stroke="#27272a"/>
+<text x="576.0" y="208" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#a1a1aa" font-weight="400" text-anchor="middle">SST</text>
+<rect x="610" y="190" width="52" height="28" rx="6" fill="#18181b" stroke="#27272a"/>
+<text x="636.0" y="208" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#a1a1aa" font-weight="400" text-anchor="middle">SST</text>
+<rect x="670" y="190" width="52" height="28" rx="6" fill="#18181b" stroke="#27272a"/>
+<text x="696.0" y="208" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#a1a1aa" font-weight="400" text-anchor="middle">SST</text>
+<rect x="730" y="190" width="52" height="28" rx="6" fill="#18181b" stroke="#27272a"/>
+<text x="756.0" y="208" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#a1a1aa" font-weight="400" text-anchor="middle">SST</text>
+<text x="520" y="245" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#a1a1aa" font-weight="700" text-anchor="start">L1</text>
+<rect x="550" y="226" width="80" height="28" rx="6" fill="#18181b" stroke="#27272a"/>
+<text x="590.0" y="244" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#a1a1aa" font-weight="400" text-anchor="middle">SST</text>
+<rect x="638" y="226" width="80" height="28" rx="6" fill="#18181b" stroke="#27272a"/>
+<text x="678.0" y="244" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#a1a1aa" font-weight="400" text-anchor="middle">SST</text>
+<rect x="726" y="226" width="80" height="28" rx="6" fill="#18181b" stroke="#27272a"/>
+<text x="766.0" y="244" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#a1a1aa" font-weight="400" text-anchor="middle">SST</text>
+<text x="520" y="281" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#a1a1aa" font-weight="700" text-anchor="start">L2</text>
+<rect x="550" y="262" width="140" height="28" rx="6" fill="#18181b" stroke="#27272a"/>
+<text x="620.0" y="280" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#a1a1aa" font-weight="400" text-anchor="middle">SST</text>
+<rect x="698" y="262" width="140" height="28" rx="6" fill="#18181b" stroke="#27272a"/>
+<text x="768.0" y="280" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#a1a1aa" font-weight="400" text-anchor="middle">SST</text>
+<path d="M796,204 C850,204 860,240 822,240" stroke="#fbbf24" stroke-width="1.3" fill="none" stroke-dasharray="4 4" marker-end="url(#mfbbf24)"/>
+<path d="M822,248 C885,248 895,276 852,276" stroke="#fbbf24" stroke-width="1.3" fill="none" stroke-dasharray="4 4" marker-end="url(#mfbbf24)"/>
+<text x="895" y="236" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#fbbf24" font-weight="400" text-anchor="middle">compaction</text>
+<text x="526" y="312" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="15" fill="#34d399" font-weight="700" text-anchor="middle">+</text>
+<text x="542" y="312" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" fill="#e4e4e7" font-weight="400" text-anchor="start">Escrituras secuenciales, altísimo throughput</text>
+<text x="526" y="338" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="15" fill="#34d399" font-weight="700" text-anchor="middle">+</text>
+<text x="542" y="338" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" fill="#e4e4e7" font-weight="400" text-anchor="start">Archivos inmutables, buena compresión</text>
+<text x="526" y="364" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="15" fill="#fb7185" font-weight="700" text-anchor="middle">−</text>
+<text x="542" y="364" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" fill="#e4e4e7" font-weight="400" text-anchor="start">Una lectura puede mirar varios niveles</text>
+<text x="526" y="390" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="15" fill="#fb7185" font-weight="700" text-anchor="middle">−</text>
+<text x="542" y="390" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" fill="#e4e4e7" font-weight="400" text-anchor="start">Compaction consume disco y CPU</text>
+<text x="520" y="470" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#a1a1aa" font-weight="400" text-anchor="start">Cassandra, ScyllaDB, RocksDB, Bigtable</text>
+</svg>

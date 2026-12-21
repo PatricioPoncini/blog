@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 500" width="980" height="500">
+<defs></defs>
+<rect x="0.5" y="0.5" width="979" height="499" rx="14" fill="#111113" stroke="#27272a"/>
+<text x="40" y="40" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="16" fill="#e4e4e7" font-weight="700" text-anchor="start">The same table, stored by rows or by columns</text>
+<rect x="40" y="56" width="900" height="32" rx="7" fill="#111113" stroke="#111113"/>
+<rect x="40" y="56" width="900" height="32" rx="7" fill="#38bdf8" fill-opacity="0.12" stroke="#38bdf8"/>
+<text x="490" y="77" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#38bdf8" font-weight="700" text-anchor="middle">SELECT SUM(amount) FROM orders</text>
+<rect x="30" y="104" width="450" height="300" rx="12" fill="#0b0b0d" stroke="#27272a"/>
+<text x="50" y="132" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="15" fill="#fbbf24" font-weight="700" text-anchor="start">Row-oriented (OLTP)</text>
+<text x="50" y="152" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#a1a1aa" font-weight="400" text-anchor="start">each full row, one after another</text>
+<rect x="50" y="170" width="400" height="30" rx="6" fill="#111113" stroke="#111113"/>
+<rect x="50" y="170" width="400" height="30" rx="6" fill="#fbbf24" fill-opacity="0.12" stroke="#fbbf24"/>
+<text x="90.0" y="190" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#e4e4e7" font-weight="400" text-anchor="middle">1</text>
+<text x="170.0" y="190" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#e4e4e7" font-weight="400" text-anchor="middle">ana</text>
+<text x="250.0" y="190" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#e4e4e7" font-weight="400" text-anchor="middle">paid</text>
+<text x="330.0" y="190" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#38bdf8" font-weight="700" text-anchor="middle">1800</text>
+<text x="410.0" y="190" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#e4e4e7" font-weight="400" text-anchor="middle">03-01</text>
+<rect x="50" y="210" width="400" height="30" rx="6" fill="#111113" stroke="#111113"/>
+<rect x="50" y="210" width="400" height="30" rx="6" fill="#fbbf24" fill-opacity="0.12" stroke="#fbbf24"/>
+<text x="90.0" y="230" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#e4e4e7" font-weight="400" text-anchor="middle">2</text>
+<text x="170.0" y="230" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#e4e4e7" font-weight="400" text-anchor="middle">juan</text>
+<text x="250.0" y="230" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#e4e4e7" font-weight="400" text-anchor="middle">paid</text>
+<text x="330.0" y="230" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#38bdf8" font-weight="700" text-anchor="middle">950</text>
+<text x="410.0" y="230" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#e4e4e7" font-weight="400" text-anchor="middle">03-01</text>
+<rect x="50" y="250" width="400" height="30" rx="6" fill="#111113" stroke="#111113"/>
+<rect x="50" y="250" width="400" height="30" rx="6" fill="#fbbf24" fill-opacity="0.12" stroke="#fbbf24"/>
+<text x="90.0" y="270" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#e4e4e7" font-weight="400" text-anchor="middle">3</text>
+<text x="170.0" y="270" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#e4e4e7" font-weight="400" text-anchor="middle">ana</text>
+<text x="250.0" y="270" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#e4e4e7" font-weight="400" text-anchor="middle">void</text>
+<text x="330.0" y="270" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#38bdf8" font-weight="700" text-anchor="middle">4200</text>
+<text x="410.0" y="270" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#e4e4e7" font-weight="400" text-anchor="middle">03-02</text>
+<rect x="50" y="290" width="400" height="30" rx="6" fill="#111113" stroke="#111113"/>
+<rect x="50" y="290" width="400" height="30" rx="6" fill="#fbbf24" fill-opacity="0.12" stroke="#fbbf24"/>
+<text x="90.0" y="310" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#e4e4e7" font-weight="400" text-anchor="middle">4</text>
+<text x="170.0" y="310" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#e4e4e7" font-weight="400" text-anchor="middle">leo</text>
+<text x="250.0" y="310" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#e4e4e7" font-weight="400" text-anchor="middle">paid</text>
+<text x="330.0" y="310" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#38bdf8" font-weight="700" text-anchor="middle">700</text>
+<text x="410.0" y="310" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#e4e4e7" font-weight="400" text-anchor="middle">03-02</text>
+<text x="50" y="350" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" fill="#fbbf24" font-weight="700" text-anchor="start">Reads 5 columns to use 1</text>
+<text x="50" y="374" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#a1a1aa" font-weight="400" text-anchor="start">Great for fetching or updating a whole order</text>
+<rect x="500" y="104" width="450" height="300" rx="12" fill="#0b0b0d" stroke="#27272a"/>
+<text x="520" y="132" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="15" fill="#34d399" font-weight="700" text-anchor="start">Column-oriented (OLAP)</text>
+<text x="520" y="152" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#a1a1aa" font-weight="400" text-anchor="start">each column in its own file</text>
+<rect x="520" y="170" width="80" height="150" rx="6" fill="#18181b" stroke="#27272a"/>
+<text x="560.0" y="190" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#a1a1aa" font-weight="400" text-anchor="middle">1</text>
+<text x="560.0" y="230" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#a1a1aa" font-weight="400" text-anchor="middle">2</text>
+<text x="560.0" y="270" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#a1a1aa" font-weight="400" text-anchor="middle">3</text>
+<text x="560.0" y="310" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#a1a1aa" font-weight="400" text-anchor="middle">4</text>
+<rect x="606" y="170" width="80" height="150" rx="6" fill="#18181b" stroke="#27272a"/>
+<text x="646.0" y="190" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#a1a1aa" font-weight="400" text-anchor="middle">ana</text>
+<text x="646.0" y="230" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#a1a1aa" font-weight="400" text-anchor="middle">juan</text>
+<text x="646.0" y="270" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#a1a1aa" font-weight="400" text-anchor="middle">ana</text>
+<text x="646.0" y="310" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#a1a1aa" font-weight="400" text-anchor="middle">leo</text>
+<rect x="692" y="170" width="80" height="150" rx="6" fill="#18181b" stroke="#27272a"/>
+<text x="732.0" y="190" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#a1a1aa" font-weight="400" text-anchor="middle">paid</text>
+<text x="732.0" y="230" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#a1a1aa" font-weight="400" text-anchor="middle">paid</text>
+<text x="732.0" y="270" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#a1a1aa" font-weight="400" text-anchor="middle">void</text>
+<text x="732.0" y="310" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#a1a1aa" font-weight="400" text-anchor="middle">paid</text>
+<rect x="778" y="170" width="80" height="150" rx="6" fill="#111113" stroke="#111113"/>
+<rect x="778" y="170" width="80" height="150" rx="6" fill="#34d399" fill-opacity="0.12" stroke="#34d399"/>
+<text x="818.0" y="190" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#34d399" font-weight="700" text-anchor="middle">1800</text>
+<text x="818.0" y="230" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#34d399" font-weight="700" text-anchor="middle">950</text>
+<text x="818.0" y="270" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#34d399" font-weight="700" text-anchor="middle">4200</text>
+<text x="818.0" y="310" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#34d399" font-weight="700" text-anchor="middle">700</text>
+<rect x="864" y="170" width="80" height="150" rx="6" fill="#18181b" stroke="#27272a"/>
+<text x="904.0" y="190" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#a1a1aa" font-weight="400" text-anchor="middle">03-01</text>
+<text x="904.0" y="230" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#a1a1aa" font-weight="400" text-anchor="middle">03-01</text>
+<text x="904.0" y="270" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#a1a1aa" font-weight="400" text-anchor="middle">03-02</text>
+<text x="904.0" y="310" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#a1a1aa" font-weight="400" text-anchor="middle">03-02</text>
+<text x="520" y="350" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" fill="#34d399" font-weight="700" text-anchor="start">Reads only amount, compressed</text>
+<text x="520" y="374" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#a1a1aa" font-weight="400" text-anchor="start">Great for aggregating millions of rows</text>
+<text x="490" y="440" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" fill="#e4e4e7" font-weight="400" text-anchor="middle">Fetching all of order 3: 1 read with rows, 5 reads with columns.</text>
+<text x="490" y="466" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#a1a1aa" font-weight="400" text-anchor="middle">The layout that wins one query loses the other.</text>
+</svg>
