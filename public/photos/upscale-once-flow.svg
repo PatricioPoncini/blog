@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 360" width="980" height="360">
+<defs><marker id="m34d399" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#34d399"/></marker><marker id="mfbbf24" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#fbbf24"/></marker><marker id="ma1a1aa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#a1a1aa"/></marker></defs>
+<rect x="0.5" y="0.5" width="979" height="359" rx="14" fill="#111113" stroke="#27272a"/>
+<text x="40" y="44" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="16" fill="#e4e4e7" font-weight="700" text-anchor="start">Borrar es el último paso, y solo si salió bien</text>
+<rect x="40" y="80" width="200" height="96" rx="10" fill="#38bdf8" fill-opacity="0.12" stroke="#38bdf8"/>
+<text x="140.0" y="112" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="15" fill="#38bdf8" font-weight="700" text-anchor="middle">1. Bajar</text>
+<text x="140.0" y="136" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#e4e4e7" font-weight="400" text-anchor="middle">modelo y paquetes</text>
+<text x="140.0" y="156" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#a1a1aa" font-weight="400" text-anchor="middle">.cache/</text>
+<rect x="280" y="80" width="200" height="96" rx="10" fill="#38bdf8" fill-opacity="0.12" stroke="#38bdf8"/>
+<text x="380.0" y="112" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="15" fill="#38bdf8" font-weight="700" text-anchor="middle">2. Procesar</text>
+<text x="380.0" y="136" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#e4e4e7" font-weight="400" text-anchor="middle">cada foto a 2x</text>
+<text x="380.0" y="156" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#a1a1aa" font-weight="400" text-anchor="middle">fotos_hd/</text>
+<rect x="520" y="80" width="200" height="96" rx="10" fill="#fbbf24" fill-opacity="0.12" stroke="#fbbf24"/>
+<text x="620.0" y="112" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="15" fill="#fbbf24" font-weight="700" text-anchor="middle">3. Comprobar</text>
+<text x="620.0" y="136" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#e4e4e7" font-weight="400" text-anchor="middle">¿están todas las fotos</text>
+<text x="620.0" y="156" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#e4e4e7" font-weight="400" text-anchor="middle">y se guardaron completas?</text>
+<rect x="760" y="80" width="180" height="96" rx="10" fill="#34d399" fill-opacity="0.12" stroke="#34d399"/>
+<text x="850.0" y="112" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="15" fill="#34d399" font-weight="700" text-anchor="middle">4. Borrar</text>
+<text x="850.0" y="136" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#e4e4e7" font-weight="400" text-anchor="middle">modelo y paquetes</text>
+<text x="850.0" y="156" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#a1a1aa" font-weight="400" text-anchor="middle">rm -rf .cache/</text>
+<rect x="520" y="240" width="200" height="84" rx="10" fill="#fb7185" fill-opacity="0.12" stroke="#fb7185"/>
+<text x="620.0" y="272" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="15" fill="#fb7185" font-weight="700" text-anchor="middle">Conservar el modelo</text>
+<text x="620.0" y="296" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#e4e4e7" font-weight="400" text-anchor="middle">y avisar dónde se detuvo</text>
+<text x="620.0" y="316" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#a1a1aa" font-weight="400" text-anchor="middle"></text>
+<path d="M240,128 L278,128" stroke="#a1a1aa" stroke-width="1.6" fill="none" marker-end="url(#ma1a1aa)"/>
+<path d="M480,128 L518,128" stroke="#a1a1aa" stroke-width="1.6" fill="none" marker-end="url(#ma1a1aa)"/>
+<path d="M720,128 L758,128" stroke="#34d399" stroke-width="1.6" fill="none" marker-end="url(#m34d399)"/>
+<path d="M620,176 L620,238" stroke="#fbbf24" stroke-width="1.6" fill="none" marker-end="url(#mfbbf24)"/>
+<path d="M520,282 L380,282 L380,178" stroke="#fbbf24" stroke-width="1.6" fill="none" stroke-dasharray="5 4" marker-end="url(#mfbbf24)"/>
+<text x="739" y="118" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#34d399" font-weight="700" text-anchor="middle">sí</text>
+<text x="632" y="212" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#fbbf24" font-weight="700" text-anchor="start">no</text>
+<text x="368" y="240" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#a1a1aa" font-weight="400" text-anchor="end">al repetir el comando,</text>
+<text x="368" y="258" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#a1a1aa" font-weight="400" text-anchor="end">sigue con las que faltan</text>
+</svg>
