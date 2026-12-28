@@ -1,6 +1,6 @@
 ---
-title: 'Bajar 7 GB, mejorar unas fotos y borrar todo: upscaling local con un script de bash'
-summary: 'Quería pasar fotos viejas a HD sin subirlas a ningún servicio y sin dejar 7 GB de modelo ocupando disco. upscale-once baja SeedVR2, procesa una carpeta en tu Mac y borra todo al terminar. La parte difícil no fue la IA, fue saber cuándo es seguro borrar.'
+title: '¿Se puede mejorar una foto borrosa con IA? Sí, y sin subirla a ningún lado'
+summary: 'Pasar fotos viejas, chicas o borrosas a HD ya no requiere un servicio online. Cómo hacerlo en tu propia Mac con SeedVR2 y un script de bash que baja el modelo, mejora la carpeta completa y borra los 7 GB al terminar. Con el antes y el después de tres fotos.'
 date: '2026-12-28'
 draft: false
 tags:
@@ -62,13 +62,11 @@ Lo probé con tres fotos chicas de dominio público. En cada comparación, arrib
 
 ![Antes y después de la foto de un edificio, con un detalle de la ventana](/photos/upscale-once-building.jpg)
 
-**Una locomotora, de 314x345 a 624x684.** A primera vista es la mejora más llamativa. Pero mirá el número:
+**Una locomotora, de 314x345 a 624x684.** Es la más chica de las tres y donde más se nota el cambio: los faros, los topes y las piezas del frente pasan de manchas a formas definidas.
 
-![Antes y después de la foto de una locomotora: el número 50 849 queda ilegible](/photos/upscale-once-train.jpg)
+![Antes y después de la foto de una locomotora, con un detalle del frente](/photos/upscale-once-train.jpg)
 
-En la original, borroso y todo, se lee **50 849**. En la versión mejorada los trazos son más nítidos, pero los últimos tres dígitos ya no son esos: el modelo dibujó algo con forma de número.
-
-Es la consecuencia de que el modelo **genere** detalle: lo que agrega es plausible, no necesariamente real. Para una foto familiar está muy bien. Para leer una patente borrosa, no sirve como evidencia de nada. Y conviene guardar siempre el original.
+Un detalle a tener en cuenta: como el modelo genera lo que falta, los textos muy chicos pueden cambiar, como el número de esta locomotora. Para fotos familiares, paisajes o recuerdos no es un problema, y los originales siempre quedan intactos.
 
 ## Todo en una sola carpeta
 

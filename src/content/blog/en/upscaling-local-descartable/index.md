@@ -1,6 +1,6 @@
 ---
-title: 'Download 7 GB, upscale some photos, delete everything: local upscaling with a bash script'
-summary: 'I wanted to turn old photos into HD without uploading them anywhere and without leaving a 7 GB model on my disk. upscale-once downloads SeedVR2, processes a folder on your Mac and deletes everything when it is done. The hard part was not the AI, it was knowing when it is safe to delete.'
+title: 'Can AI improve a blurry photo? Yes, and without uploading it anywhere'
+summary: 'Turning old, small or blurry photos into HD no longer requires an online service. How to do it on your own Mac with SeedVR2 and a bash script that downloads the model, upscales the whole folder and deletes the 7 GB when it is done. With the before and after of three photos.'
 date: '2026-12-28'
 draft: false
 tags:
@@ -62,13 +62,11 @@ I tried it with three small public domain photos. In each comparison, the photo 
 
 ![Before and after of a building photo, with a detail of the window](/photos/upscale-once-building-en.jpg)
 
-**A locomotive, from 314x345 to 624x684.** At first glance it is the most striking improvement. But look at the number:
+**A locomotive, from 314x345 to 624x684.** It is the smallest of the three and the one where the change is most noticeable: the headlights, the buffers and the parts at the front go from smudges to well-defined shapes.
 
-![Before and after of a locomotive photo: the number 50 849 becomes unreadable](/photos/upscale-once-train-en.jpg)
+![Before and after of a locomotive photo, with a detail of the front](/photos/upscale-once-train-en.jpg)
 
-In the original, blurry as it is, you can read **50 849**. In the upscaled version the strokes are sharper, but the last three digits are no longer those: the model drew something shaped like a number.
-
-That is the consequence of a model that **generates** detail: what it adds is plausible, not necessarily real. That is great for a family photo. For reading a blurry license plate, it is not evidence of anything. And it is always worth keeping the original.
+One thing to keep in mind: because the model generates what is missing, very small text can change, like the number on this locomotive. For family photos, landscapes or memories that is not a problem, and the originals are always left intact.
 
 ## Everything in one folder
 
