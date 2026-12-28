@@ -16,6 +16,7 @@ tags:
 - [El problema](#el-problema)
 - [Qué hace upscale-once](#qué-hace-upscale-once)
 - [El resultado](#el-resultado)
+- [Comparar antes y después](#comparar-antes-y-después)
 - [Todo en una sola carpeta](#todo-en-una-sola-carpeta)
 - [Lo que no era tan simple](#lo-que-no-era-tan-simple)
 - [Cuándo no borrar](#cuándo-no-borrar)
@@ -67,6 +68,20 @@ Lo probé con tres fotos chicas de dominio público. En cada comparación, arrib
 ![Antes y después de la foto de una locomotora, con un detalle del frente](/photos/upscale-once-train.jpg)
 
 Un detalle a tener en cuenta: como el modelo genera lo que falta, los textos muy chicos pueden cambiar, como el número de esta locomotora. Para fotos familiares, paisajes o recuerdos no es un problema, y los originales siempre quedan intactos.
+
+## Comparar antes y después
+
+Para ver si valió la pena no hace falta abrir los archivos de a uno. Con `--compare`, al terminar se abre una página con un control deslizante sobre cada foto:
+
+```sh
+./upscale.sh ~/Desktop/fotos --compare
+```
+
+![La página de comparación con la foto del edificio: a la izquierda el original, a la derecha el resultado](/photos/upscale-once-compare.jpg)
+
+También tiene zoom, que es donde más se nota la diferencia. Es un HTML local que lee las fotos de tu disco, así que tampoco se sube nada. Y si la carpeta ya estaba mejorada, solo arma la página, sin bajar el modelo.
+
+Si la carpeta es grande, conviene empezar con `--try`: mejora una sola foto, te muestra la comparación y te pregunta si seguís con el resto.
 
 ## Todo en una sola carpeta
 
@@ -144,6 +159,7 @@ Todas esas comprobaciones existen para tomar una única decisión: borrar o no b
 | Qué pasó                                  | ¿Se borra el modelo? |
 | ----------------------------------------- | -------------------- |
 | Todas las fotos pendientes se completaron | Sí                   |
+| Probaste con `--try` y elegiste no seguir | Sí                   |
 | mflux falló o faltan resultados           | No                   |
 | Cortaste el proceso con `Ctrl+C`          | No                   |
 | Alguna foto pudo haber salido negra       | No, y te avisa       |
@@ -171,6 +187,6 @@ La parte que parecía difícil, correr un modelo de IA en mi máquina, se resolv
 
 Nada de eso es específico de la IA. Vale para cualquier script que termine en un `rm -rf`.
 
-El código está en [GitHub](https://github.com/PatricioPoncini/upscale-once), y es un solo archivo.
+El código está en [GitHub](https://github.com/PatricioPoncini/upscale-once): un script de bash y una página HTML.
 
 **¡Gracias por leer, nos vemos en la próxima entrega!** 👋

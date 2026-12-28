@@ -16,6 +16,7 @@ tags:
 - [The problem](#the-problem)
 - [What upscale-once does](#what-upscale-once-does)
 - [The result](#the-result)
+- [Comparing before and after](#comparing-before-and-after)
 - [Everything in one folder](#everything-in-one-folder)
 - [What was not so simple](#what-was-not-so-simple)
 - [When not to delete](#when-not-to-delete)
@@ -67,6 +68,20 @@ I tried it with three small public domain photos. In each comparison, the photo 
 ![Before and after of a locomotive photo, with a detail of the front](/photos/upscale-once-train-en.jpg)
 
 One thing to keep in mind: because the model generates what is missing, very small text can change, like the number on this locomotive. For family photos, landscapes or memories that is not a problem, and the originals are always left intact.
+
+## Comparing before and after
+
+You do not need to open the files one by one to see if it was worth it. With `--compare`, a page opens at the end with a slider over each photo:
+
+```sh
+./upscale.sh ~/Desktop/photos --compare
+```
+
+![The comparison page with the building photo: the original on the left, the result on the right](/photos/upscale-once-compare.jpg)
+
+It also has zoom, which is where the difference shows the most. It is a local HTML file that reads the photos from your disk, so nothing is uploaded here either. And if the folder was already upscaled, it only creates the page, without downloading the model.
+
+For a large folder, it is worth starting with `--try`: it upscales a single photo, shows you the comparison and asks whether to continue with the rest.
 
 ## Everything in one folder
 
@@ -144,6 +159,7 @@ All those checks exist to make a single decision: delete or not. This is the rul
 | What happened                         | Is the model deleted? |
 | ------------------------------------- | --------------------- |
 | Every pending photo was completed     | Yes                   |
+| You tried `--try` and chose to stop   | Yes                   |
 | mflux failed or results are missing   | No                    |
 | You stopped the process with `Ctrl+C` | No                    |
 | A photo may have come out black       | No, and it warns you  |
@@ -171,6 +187,6 @@ The part that seemed hard, running an AI model on my machine, took one command. 
 
 None of this is specific to AI. It applies to any script that ends in an `rm -rf`.
 
-The code is on [GitHub](https://github.com/PatricioPoncini/upscale-once), and it is a single file.
+The code is on [GitHub](https://github.com/PatricioPoncini/upscale-once): a bash script and an HTML page.
 
 **Thanks for reading, see you in the next one!** 👋

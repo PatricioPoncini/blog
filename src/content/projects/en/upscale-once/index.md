@@ -39,6 +39,8 @@ cd upscale-once
 
 The results are saved in `~/Desktop/photos_hd`. It needs about 10 GB of free space while it runs, and by default it skips photos over 2.25 MP.
 
+Add `--compare` to open a page that compares the before and after, or `--try` to test a single photo before continuing with the rest.
+
 ## Technologies used
 
 - **Bash**, compatible with the 3.2 version that ships with macOS

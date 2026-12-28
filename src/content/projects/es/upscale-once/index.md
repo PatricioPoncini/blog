@@ -39,6 +39,8 @@ cd upscale-once
 
 Los resultados quedan en `~/Desktop/fotos_hd`. Hacen falta unos 10 GB libres mientras corre, y por defecto saltea las fotos de más de 2,25 MP.
 
+Con `--compare` se abre una página para comparar el antes y el después, y con `--try` probás con una sola foto antes de seguir con el resto.
+
 ## Tecnologías usadas
 
 - **Bash**, compatible con la versión 3.2 que trae macOS
