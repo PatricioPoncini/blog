@@ -1,6 +1,6 @@
 ---
 title: 'Retrying won''t save you: the dual write problem on AWS'
-summary: 'A dual write is saving to the database and publishing an event as if they were a single operation. They are not: if your Lambda dies in between, the money moved and nobody found out. Why neither retries nor transactions fix a dual write, and how to remove it on AWS with DynamoDB Streams, an outbox and a Lambda, including the limits that come with it.'
+summary: 'A dual write is saving to the database and publishing an event as if they were a single operation. They are not: if your service crashes in between, the money moved and nobody found out. Why neither retries nor transactions fix a dual write, and how to remove it on AWS with DynamoDB Streams, an outbox and a Lambda, including the limits that come with it.'
 date: '2026-12-29'
 draft: false
 tags:
@@ -27,14 +27,14 @@ tags:
 - [Conclusion](#conclusion)
 
 ## The scene
-Ana opens her digital wallet and sends Juan $50,000. On the other side, a Lambda does two things:
+Ana opens her digital wallet and sends Juan $50,000. On the other side, the transfer service does two things:
 
 1. It saves the transfer in DynamoDB.
 2. It publishes a `TransferCompleted` event to SNS.
 
-Three services depend on that event: the one that tells Juan he received money, the fraud service, and the one that sends Ana her receipt.
+Three other services depend on that event: the one that tells Juan he received money, the fraud service, and the one that sends Ana her receipt.
 
-One day, the Lambda hits its timeout right after step 1. The money moved, but the event never left. Juan doesn't find out, Ana has no receipt, and fraud never saw the transfer. There's no clear error either: in the database, the transfer looks perfect.
+One day, the service restarts because of a deploy right after step 1. The money moved, but the event never left. Juan doesn't find out, Ana has no receipt, and fraud never saw the transfer. There's no clear error either: in the database, the transfer looks perfect.
 
 ## What dual write is
 You have a **dual write** whenever one operation writes to two different systems that don't share a transaction. Since they can fail independently, there are four possible endings:
@@ -46,9 +46,9 @@ The problem isn't in either of the two lines, but in the gap between them. That'
 ## Fixes that don't fix anything
 **Publish first, save later.** If DynamoDB rejects the write, Juan gets a notification for money he never received. That's worse than before.
 
-**Retry.** It helps if SNS had a passing error. If it was the Lambda that died, the retries in your code died with it.
+**Retry.** It helps if SNS had a passing error. If it was your service that crashed, the retries went down with it.
 
-AWS can run it again: if the invocation was asynchronous, [it tries two more times by default](https://docs.aws.amazon.com/lambda/latest/dg/invocation-async-error-handling.html). But that new attempt starts from scratch and finds the transfer already saved. If you didn't plan for it, it duplicates the transfer. If it skips the transfer as a repeat, it skips the event too. For retries to work, something has to remember what was left pending.
+The caller can retry too, for example Ana's app. But that new request starts from scratch and finds the transfer already saved. If you didn't plan for it, it duplicates the transfer. If it skips the transfer as a repeat, it skips the event too. For retries to work, something has to remember what was left pending.
 
 **Use a DynamoDB transaction.** It's truly atomic, but only across DynamoDB items. SNS doesn't take part, so the gap is still in the same place.
 
@@ -57,7 +57,7 @@ The first two try to coordinate two systems. The third isn't enough on its own, 
 ## The idea: write only once
 If you can't write to two systems atomically, **write to one and let the second find out from the first**.
 
-DynamoDB already ships the piece you need. [DynamoDB Streams](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/Streams.html) is an ordered log of the changes in a table, kept for 24 hours. Your service saves and it's done. Then a Lambda connected to the stream receives the change and publishes it. The stream is exactly what was missing: something that remembers what's pending even if the process dies.
+DynamoDB already ships the piece you need. [DynamoDB Streams](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/Streams.html) is an ordered log of the changes in a table, kept for 24 hours. Your service saves to the table and it's done. That change enters the stream, the stream triggers a Lambda, and the Lambda publishes the event. The stream is exactly what was missing: something that remembers what's pending even if the process dies.
 
 ![The service writes only to DynamoDB, the stream records the change and a Lambda publishes it to SNS, which fans it out to three SQS queues](/photos/dynamo-streams-architecture-en.svg)
 
