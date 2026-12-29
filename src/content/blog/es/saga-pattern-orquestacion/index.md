@@ -201,7 +201,7 @@ La idea de la saga es simple. Lo difícil está en todo lo que puede salir mal c
 
 Si querés profundizar en esto, tengo un [post entero sobre idempotencia](/blog/que-es-la-idempotencia).
 
-**2. Transactional outbox.** Un servicio no puede guardar en su base y publicar en RabbitMQ "al mismo tiempo": si guarda y se cae antes de publicar, el mensaje se pierde, y si publica y después falla el commit, mandó algo que nunca pasó. La solución es guardar el mensaje en una tabla `outbox` **dentro de la misma transacción** y que un proceso aparte lo publique después. Ese proceso usa `for update skip locked` para que varias instancias no publiquen el mismo mensaje.
+**2. Transactional outbox.** Un servicio no puede guardar en su base y publicar en RabbitMQ "al mismo tiempo": si guarda y se cae antes de publicar, el mensaje se pierde, y si publica y después falla el commit, mandó algo que nunca pasó. La solución es guardar el mensaje en una tabla `outbox` **dentro de la misma transacción** y que un proceso aparte lo publique después. Ese proceso usa `for update skip locked` para que varias instancias no publiquen el mismo mensaje. En AWS, DynamoDB Streams y una Lambda pueden ocupar ese lugar: lo cuento en [cómo evitar el dual write con Streams y Lambda](/blog/dual-write-dynamodb-streams).
 
 **3. Las compensaciones también fallan.** ¿Qué pasa si falla el reembolso? No se puede "compensar la compensación". En el proyecto las compensaciones se reintentan hasta que salen. Y si un servicio directamente no responde después de 5 intentos, la saga queda en `FAILED`: es la forma de decir "esto necesita que lo mire una persona". Ningún patrón te salva del 100% de los casos, pero sí te deja saber exactamente dónde quedó todo.
 

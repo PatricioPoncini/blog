@@ -13,6 +13,8 @@ export function formatDate(date: Date, lang: Lang = 'es') {
     month: 'short',
     day: '2-digit',
     year: 'numeric',
+    // Frontmatter dates are parsed as midnight UTC
+    timeZone: 'UTC',
   }).format(date)
 }
 

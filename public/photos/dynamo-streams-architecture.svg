@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 400" width="980" height="400">
+<defs><marker id="m38bdf8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"/></marker><marker id="ma1a1aa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#a1a1aa"/></marker><marker id="mfbbf24" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#fbbf24"/></marker></defs>
+<rect x="0.5" y="0.5" width="979" height="399" rx="14" fill="#111113" stroke="#27272a"/>
+<text x="40" y="40" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="16" fill="#e4e4e7" font-weight="700" text-anchor="start">Una sola escritura: el stream se entera solo</text>
+<rect x="30" y="140" width="140" height="96" rx="10" fill="#38bdf8" fill-opacity="0.1" stroke="#38bdf8"/>
+<text x="100.0" y="185.0" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14" fill="#e4e4e7" font-weight="700" text-anchor="middle">Servicio</text>
+<text x="100.0" y="204.0" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#a1a1aa" font-weight="400" text-anchor="middle">Ana → Juan, $50.000</text>
+<line x1="170" y1="188" x2="204" y2="188" stroke="#38bdf8" stroke-width="1.6" marker-end="url(#m38bdf8)"/>
+<rect x="208" y="140" width="140" height="96" rx="10" fill="#34d399" fill-opacity="0.1" stroke="#34d399"/>
+<text x="278.0" y="177.0" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14" fill="#e4e4e7" font-weight="700" text-anchor="middle">DynamoDB</text>
+<text x="278.0" y="196.0" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#a1a1aa" font-weight="400" text-anchor="middle">lo único que</text>
+<text x="278.0" y="212.0" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#a1a1aa" font-weight="400" text-anchor="middle">escribe el servicio</text>
+<line x1="348" y1="188" x2="382" y2="188" stroke="#fbbf24" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#mfbbf24)"/>
+<rect x="386" y="140" width="140" height="96" rx="10" fill="#fbbf24" fill-opacity="0.1" stroke="#fbbf24"/>
+<text x="456.0" y="177.0" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14" fill="#e4e4e7" font-weight="700" text-anchor="middle">Stream</text>
+<text x="456.0" y="196.0" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#a1a1aa" font-weight="400" text-anchor="middle">cada cambio,</text>
+<text x="456.0" y="212.0" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#a1a1aa" font-weight="400" text-anchor="middle">hasta 24 horas</text>
+<line x1="526" y1="188" x2="560" y2="188" stroke="#fbbf24" stroke-width="1.6" marker-end="url(#mfbbf24)"/>
+<rect x="564" y="140" width="120" height="96" rx="10" fill="#fbbf24" fill-opacity="0.1" stroke="#fbbf24"/>
+<text x="624.0" y="177.0" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14" fill="#e4e4e7" font-weight="700" text-anchor="middle">Lambda</text>
+<text x="624.0" y="196.0" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#a1a1aa" font-weight="400" text-anchor="middle">arma el evento</text>
+<text x="624.0" y="212.0" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#a1a1aa" font-weight="400" text-anchor="middle">y lo publica</text>
+<line x1="684" y1="188" x2="712" y2="188" stroke="#fbbf24" stroke-width="1.6" marker-end="url(#mfbbf24)"/>
+<rect x="716" y="152" width="70" height="72" rx="10" fill="#38bdf8" fill-opacity="0.1" stroke="#38bdf8"/>
+<text x="751.0" y="193.0" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14" fill="#e4e4e7" font-weight="700" text-anchor="middle">SNS</text>
+<line x1="786" y1="188" x2="816" y2="112" stroke="#a1a1aa" stroke-width="1.6" marker-end="url(#ma1a1aa)"/>
+<rect x="820" y="86" width="130" height="52" rx="10" fill="#0b0b0d" stroke="#27272a"/>
+<text x="885" y="109" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" fill="#e4e4e7" font-weight="700" text-anchor="middle">Notificaciones</text>
+<text x="885" y="126" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#a1a1aa" font-weight="400" text-anchor="middle">cola SQS</text>
+<line x1="786" y1="188" x2="816" y2="188" stroke="#a1a1aa" stroke-width="1.6" marker-end="url(#ma1a1aa)"/>
+<rect x="820" y="162" width="130" height="52" rx="10" fill="#0b0b0d" stroke="#27272a"/>
+<text x="885" y="185" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" fill="#e4e4e7" font-weight="700" text-anchor="middle">Antifraude</text>
+<text x="885" y="202" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#a1a1aa" font-weight="400" text-anchor="middle">cola SQS</text>
+<line x1="786" y1="188" x2="816" y2="264" stroke="#a1a1aa" stroke-width="1.6" marker-end="url(#ma1a1aa)"/>
+<rect x="820" y="238" width="130" height="52" rx="10" fill="#0b0b0d" stroke="#27272a"/>
+<text x="885" y="261" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" fill="#e4e4e7" font-weight="700" text-anchor="middle">Comprobantes</text>
+<text x="885" y="278" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#a1a1aa" font-weight="400" text-anchor="middle">cola SQS</text>
+<text x="278" y="262" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#34d399" font-weight="700" text-anchor="middle">escritura confirmada</text>
+<text x="456" y="262" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#fbbf24" font-weight="700" text-anchor="middle">lo registra DynamoDB</text>
+<rect x="40" y="330" width="900" height="38" rx="8" fill="#34d399" fill-opacity="0.1" stroke="#34d399"/>
+<text x="490" y="354" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" fill="#34d399" font-weight="700" text-anchor="middle">Si la escritura falla, no hay registro en el stream. Si se confirma, el registro está.</text>
+</svg>

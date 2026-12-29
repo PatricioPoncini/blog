@@ -211,7 +211,7 @@ The idea of the saga is simple. The hard part is everything that can go wrong wi
 
 If you want to go deeper into this, I have a [whole post about idempotency](/en/blog/que-es-la-idempotencia).
 
-**2. Transactional outbox.** A service cannot save to its database and publish to RabbitMQ "at the same time": if it saves and crashes before publishing, the message is lost, and if it publishes and then the commit fails, it sent something that never happened. The solution is to save the message in an `outbox` table **within the same transaction** and have a separate process publish it later. That process uses `for update skip locked` so that multiple instances do not publish the same message.
+**2. Transactional outbox.** A service cannot save to its database and publish to RabbitMQ "at the same time": if it saves and crashes before publishing, the message is lost, and if it publishes and then the commit fails, it sent something that never happened. The solution is to save the message in an `outbox` table **within the same transaction** and have a separate process publish it later. That process uses `for update skip locked` so that multiple instances do not publish the same message. On AWS, DynamoDB Streams and a Lambda can take its place: I cover that in [avoiding dual writes with Streams and Lambda](/en/blog/dual-write-dynamodb-streams).
 
 **3. Compensations fail too.** What happens if the refund fails? You cannot "compensate the compensation". In the project, compensations are retried until they succeed. And if a service does not respond at all after 5 attempts, the saga ends in `FAILED`: that is the way of saying "a person needs to look at this". No pattern saves you in 100% of cases, but it does let you know exactly where everything stopped.
 
